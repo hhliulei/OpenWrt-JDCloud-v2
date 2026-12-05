@@ -4,14 +4,14 @@
 # 记录该次定时构建实际用的各源提交号（git clone --depth=1 拉到的分支最新提交）。
 # 提交信息带 [skip ci]，且本文件不在 push 触发的 paths 里，不会触发新的构建。
 # 内核版本以各 Release 里附的 Config-*.txt / upstream-lock.txt 为准。
-# 最后同步：26.12.04-22.19（UTC+8），对应定时构建 https://github.com/hhliulei/OpenWrt-JDCloud-v2/actions/runs/47253458660
+# 最后同步：26.12.06-04.49（UTC+8），对应定时构建 https://github.com/hhliulei/OpenWrt-JDCloud-v2/actions/runs/47506881874
 #
 # 源码 / 分支 / 构建用提交：
-#   immortalwrt https://github.com/laipeng668/immortalwrt.git openwrt-25.12 f1df393dd61a2f50de7b4368312f41d7ff952e12
-#   libwrt https://github.com/LiBwrt/openwrt-6.x.git 25.12-nss 7c3dc56aa4f38c9b7cda3b92878c1aece6fc8319
-#   openwrt https://github.com/openwrt/openwrt.git main 22c74e201ccc80bcf1d97237185a3e982830a864
+#   immortalwrt https://github.com/laipeng668/immortalwrt.git openwrt-25.12 1d29f83849d5e89534e895cde2b5e624ffb0e79b
+#   libwrt https://github.com/LiBwrt/openwrt-6.x.git 25.12-nss 4923bfe4d1a6f62966b476d1441fe1c781f6e26e
+#   openwrt https://github.com/openwrt/openwrt.git main 4f52292e57e6e19cb4df83103a64f2df507434aa
 #   ppe https://github.com/JuliusBairaktaris/openwrt-ppe-nss.git ppe-nss 02e9fb482d9d664c7ac60063ef4f2f9adce8c0a2
-#   ppe-immwrt https://github.com/VIKINGYFY/immortalwrt.git owrt b947ebeb6e501bc6fce2a0e05407bc836b573bcf
+#   ppe-immwrt https://github.com/VIKINGYFY/immortalwrt.git owrt 3f9c8f966876e308289a92f3a8620368d6583366
 #
 # 追加的插件 feed（scripts/diy-part1.sh）：
 #   src-git openclash    https://github.com/vernesong/OpenClash.git
